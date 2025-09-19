@@ -1,0 +1,419 @@
+@import url('https://fonts.googleapis.com/css2?family=Aguafina+Script&family=Explora&display=swap');
+
+body {
+    margin: 0;
+
+}
+
+header {
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    flex-direction: row;
+    height: 65px;
+    align-items: center;
+    box-shadow: 0px 8px 8px grey;
+    margin-bottom: 10px;
+
+
+
+    .headglobal {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        align-content: center;
+    }
+
+    .headNav nav ul {
+        display: flex;
+        flex-direction: row;
+        ;
+    }
+
+    .headNav {
+        display: flex;
+        flex-direction: row;
+        width: 1080px;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 40px;
+        padding-top: 10px;
+        font-size: 16px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: lighter;
+
+    }
+
+    .navBar a {
+        display: flex;
+        flex-direction: row;
+        width: 100px;
+        justify-content: space-between;
+        padding-right: 0px;
+        padding-bottom: 5px;
+    }
+
+    h1 {
+        margin: 0;
+        padding-left: 100px;
+        font-size: 35px;
+        font-weight: bold;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: lighter;
+        text-shadow: 2px 2px 2px rgb(156, 155, 155);
+    }
+
+    h1 a {
+        letter-spacing: -3px;
+    }
+
+    nav,
+    ul,
+    li,
+    a {
+        text-decoration: none;
+        list-style-type: none;
+        padding: 0;
+        color: black;
+        letter-spacing: 2px;
+    }
+
+    .navBar a:hover{
+        text-decoration: underline 2px rgba(193, 149, 67, 0.796);
+        margin-top: 2px;
+    }
+
+    .rec {
+        margin-right: 15px;
+    }
+
+    .connex ul {
+        margin: 0;
+        width: 40px;
+        padding-bottom: 8px;
+
+    }
+
+    .connex a {
+        border: solid rgb(193, 149, 67) 1px;
+        border-radius: 20px;
+        padding: 8px 10px 8px 10px;
+        box-shadow: 2px 2px 2px rgb(179, 178, 178);
+    }
+}
+
+
+
+
+
+    .path {
+        background-color: rgb(215, 215, 215);
+        height: 20px;
+        border-bottom: solid black 1px;
+    }
+
+    .pathText{
+        display: flex;
+        align-items: center;
+        align-content: center;
+
+    }
+
+    .path p{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 105px;
+        letter-spacing: 2px;
+        font-size: 15px;
+        
+    }
+
+    .firstView {
+        background-color: rgba(193, 149, 67, 0.796);
+        height: 350px;
+    }
+
+    .searchInput input {
+        width: 600px;
+        padding: 15px;
+        margin-left: 450px;
+        margin-top: 20px;
+        border-radius: 20px;
+        border: none;
+        text-align: center;
+        box-shadow: 5px 5px 5px rgba(144, 112, 52, 0.796);
+        font-size: 15px;
+        
+    }
+
+    .searchInput{
+        display: flex;
+        align-items: center;
+        align-content: center;
+       
+    }
+
+    .searchimg{
+        width: 40px;
+        margin-top: 20px;
+    }
+    
+    .imgPres img{
+        width: 350px;
+        height: 230px;
+        border-radius: 20px;
+        box-shadow: 5px 5px 5px rgba(144, 112, 52, 0.796);
+    }
+
+    .imgPres{
+
+        display: flex;
+        flex-direction: row;
+        padding: 10px;
+        justify-content: space-evenly;
+        padding-top: 25px;
+    }
+
+    .imgPres p{
+        margin: 0;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight:10;
+        letter-spacing: 2px;
+        color: rgba(100, 88, 65, 0.796);
+        padding-bottom: 15px;
+    }
+
+
+
+
+
+
+#recipeContainer {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+
+}
+
+article {
+    border: solid #e8e3e3 0.2px;
+    background-color: #ffffffad;
+    border-radius: 20px;
+    width: 250px;
+    height: 380px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    box-shadow: 5px 5px 5px #7f7f7f;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    align-content: space-between;
+}
+
+article img{
+    width: 150px;
+    height:100px;
+   border-radius: 10px;
+}
+
+article p{
+    margin: 0;
+    text-align: center;
+    padding: 5px;
+
+}
+
+.namecard {
+    text-align: center;
+    font-size: 25px;
+    margin: 0;
+    font-weight: bolder;
+    color: rgba(193, 149, 67, 0.796);
+
+}
+
+h2{
+
+    font-size: 50px;
+    padding-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+h3{
+    font-size: 40px;
+    font-family: 'Aguafina Script';
+    text-align: center;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.btn {
+    padding: 5px;
+    margin: 4px;
+    width: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color:  rgba(193, 149, 67, 0.796);
+    color: rgb(61, 61, 61);
+    box-shadow: 2px 2px 2px #a19b9b;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+
+
+.btn1 {
+    padding: 5px;
+    margin: 4px;
+    width: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #578E7E;
+    box-shadow: 2px 2px 2px #a19b9b;;
+    border: none;
+    background-color: rgba(197, 114, 54, 0.796);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(61, 61, 61);
+    font-weight: bold;
+}
+
+
+.btncontainer {
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+    align-content: flex-end;
+    align-items: flex-end;
+    justify-content:center;
+
+}
+
+
+#btna {
+    padding: 10px;
+    width: 200px;
+    border-radius: 15px;
+    font-size: 18px;
+    border: none;
+    box-shadow: 5px 5px 5px #535252;;
+    color: rgb(71, 69, 69);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color:  rgba(193, 149, 67, 0.796);
+}
+
+
+
+
+
+.btnadd {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 8px;
+    font-weight: bold;
+    gap: 100px;
+}
+
+h2 {
+    text-align: center;
+    margin: 0;
+    padding-bottom: 10px;
+
+}
+
+#namepop{
+    color:  rgba(193, 149, 67, 0.796);
+}
+.popup form {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.popup button {
+    width: 200px;
+    margin: auto;
+    padding: 5px;
+    border-radius: 20px;
+    margin-top: 30px;
+    color:  rgba(193, 149, 67, 0.796);
+
+}
+
+.popup input {
+    padding: 10px;
+    width: 180px;
+    border-radius: 5px;
+}
+
+.popup div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popup-container {
+    background-color: rgba(0, 0, 0, 0.759);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.popup {
+   
+    background-color: #d9d6d6;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    display: flex;
+    border-radius: 30px;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 30px;
+    width: 400px;
+    box-shadow: 5px 5px 5px #a19b9b;
+}
+
+
+.hidden {
+    display: none !important;
+}
+
+
+
+

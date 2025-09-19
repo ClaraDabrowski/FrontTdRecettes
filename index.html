@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Épicurien.com</title>
+</head>
+
+<body>
+    <header>
+        <div class="headglobal">
+            <div>
+                <h1><a href="#">ÉPICURIEN</a></h1>
+            </div>
+            <div class="headNav">
+                <div class="navBar">
+                    <nav>
+                        <ul>
+                            <li>
+                                <a href="#">Accueil</a>
+                            </li>
+                            <li>
+                                <a class="rec" href="#">Recettes</a>
+                            </li>
+                            <li>
+                                <a href='creer'>Créer</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="connex">
+                    <nav>
+                        <ul>
+                            <a href="#">Connexion</a>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="path">
+            <div class="pathText">
+            </div>
+        </section>
+        <section class="firstView">
+            <div class="imgPres">
+                <div>
+                    <a href="#"><img src="./assets/images/medium_753_Vegetarien_Fusillis_pesto_r_bo_2bf3faf4cc_jpg.png"
+                            alt="entrée"></a>
+                </div>
+                <div>
+                    <a href="#"><img src="./assets/images/medium_682_Viande_Fricasse_de_pou_r_aba179a6be_jpg.png"
+                            alt="plat"></a>
+                </div>
+                <div>
+                    <a href="#"><img src="./assets/images/Z.png" alt="dessert"></a>
+                </div>
+                <div>
+                    <a href="#"><img src="./assets/images/medium_2205_Viande_Pates_Orzo_Por_r_36973310a1_jpg.png"
+                            alt="viande"></a>
+                </div>
+            </div>
+            <div class="searchInput">
+                <input type="zoneSaisie" type="text" placeholder="Rechercher une recette.." id="searchBar">
+                <img class="searchimg" src="./assets/images/search.png" alt="search">
+            </div>
+        </section>
+        <section>
+            <h2>Des recettes gourmandes,</h2>
+            <h3>faciles et expliquées en détail</h3>
+            <div class="btnadd">
+                <button id="btna">+ RECETTES</button>
+            </div>
+            <div id="recipeContainer" class="recipeContainer"></div>
+        </section>
+        <section>
+            <div id="popup-container" class="popup-container">
+                <div id="popup" class="popup">
+                    <h2 id="namepop">Ajouter une recette :</h2>
+                    <form>
+                        <div>
+                            <label for="TitreRecette">Nom de la recette :</label>
+                            <input type="text" placeholder="Nom.." id="TitreRecette">
+                        </div>
+                        <div>
+                            <label for="Ingredients">Ingrédients :</label>
+                            <input type="text" placeholder="Ingrédients.." id="Ingredients">
+                        </div>
+                        <div>
+                            <label for="Instructions">Instructions :</label>
+                            <input type="text" id="Instructions">
+                        </div>
+                        <div>
+                            <label for="TempsPrep">Temps de préparation :</label>
+                            <input type="text" id="TempsPrep">
+                        </div>
+                        <div>
+                            <label for="TempsCuisson">Temps de cuisson :</label>
+                            <input type="text" id="TempsCuisson">
+                        </div>
+                        <div>
+                            <label for="Difficulte">Difficulté :</label>
+                            <input type="text" id="Difficulte">
+                        </div>
+                        <div>
+                            <label for="Categorie">Catégorie :</label>
+                            <input type="text" id="Categorie">
+                        </div>
+                        <div>
+                            <label for="Image">Image :</label>
+                            <input type="file" name="Image" id="Image">
+                        </div>
+
+                        <button type="button" id="btnAddForm">Valider</button>
+                    </form>
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <script src="./assets/js/modal.js"></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
